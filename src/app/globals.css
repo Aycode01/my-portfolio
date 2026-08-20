@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f4f2ee;
+  --surface: #fffcf8;
+  --fg: #16181d;
+  --muted: #5c616b;
+  --border: #d8d3cb;
+  --accent: #6b4f2e;
+  --accent-soft: rgba(107, 79, 46, 0.1);
+  --grid: rgba(22, 24, 29, 0.045);
+  --status: #2f7d4a;
+}
+
+.dark {
+  --bg: #0c0e12;
+  --surface: #14171c;
+  --fg: #eceae4;
+  --muted: #9aa0a8;
+  --border: #2a2f38;
+  --accent: #c4a574;
+  --accent-soft: rgba(196, 165, 116, 0.12);
+  --grid: rgba(236, 234, 228, 0.035);
+  --status: #6fbf86;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-ibm-sans);
+  --font-mono: var(--font-ibm-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-ibm-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hairline {
+  box-shadow: inset 0 0 0 1px var(--border);
+}
