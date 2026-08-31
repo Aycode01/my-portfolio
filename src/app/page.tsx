@@ -1,9 +1,11 @@
 import { About } from "@/components/About";
-import { Contact, Footer } from "@/components/Contact";
+import { Contact } from "@/components/Contact";
+import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
 import { OpenSource } from "@/components/OpenSource";
 import { Projects } from "@/components/Projects";
+import { Approach } from "@/components/Approach";
 import { Skills } from "@/components/Skills";
 
 export default function Home() {
@@ -21,6 +23,7 @@ export default function Home() {
         <About />
         <Projects />
         <OpenSource />
+        <Approach />
         <Skills />
         <Contact />
       </main>
